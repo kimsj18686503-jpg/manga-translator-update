@@ -1,9 +1,12 @@
 {
-  "version": "3.0.0",
-  "notes": "",
+  "version": "4.0.1",
+  "notes": "업데이트가 잘 되는지 확인하는 판이에요. 바뀐 기능은 없어요.",
   "patch": {
-    "min": "3.0.0",
-    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases"
+    "min": "4.0.0",
+    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.1/MangaTranslator_Update_4.0.1.exe",
+    "size": 5476000,
+    "sha256": "5fd92b71c3a32f46af21318cecc6b4119b5b0415c3f94400a794b089bf4a53b4",
+    "sign": "ffc4061ebf5751d55b48efcd7878be4794023fc3f23508ec67ed4a4d9123b927bc7541badac29a05a9eb021db445c4b86a3d9e48843e5e112ee423dca2ec8505"
   },
   "full": {
     "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases"
