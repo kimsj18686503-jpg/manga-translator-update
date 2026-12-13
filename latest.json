@@ -1,12 +1,12 @@
 {
-  "version": "4.0.2",
-  "notes": "2PC 묶음처럼 등록키 두 개를 함께 붙여 넣어도 이 PC에 맞는 등록키로 등록돼요.",
+  "version": "4.0.3",
+  "notes": "목차와 영어가 섞인 글을 원본에 더 가깝게 넣어요.\n· 목차: 화 제목을 줄마다 같은 크기로 가지런히 넣고, 쪽 번호와 점줄은 원본 그대로 둬요.\n· 영어·숫자: 일본어 옆에 따로 쓰인 영어·숫자는 원본 그대로 두고, 대사 속 영어 낱말은 철자 그대로 넣어요.",
   "patch": {
     "min": "4.0.0",
-    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.2/MangaTranslator_Update_4.0.2.exe",
-    "size": 5476322,
-    "sha256": "c804b7608aadcb25228f3797bb95e579a4ff05e81eedc794658a59a480417375",
-    "sign": "3cf75f8b193ff40d9c4ab1751a6bd21ab8382fe252f6683dc61dea36dd9a472fd47d9bf8cf95057c2f1bc483b42b33740d9a60a544ebaa39d7e7b86754258401"
+    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.3/MangaTranslator_Update_4.0.3.exe",
+    "size": 5481718,
+    "sha256": "5c65f5ded8827c9b13ff9eee8d40835471b6858f4dd58dac1c69aa3666aea59b",
+    "sign": "019adf72e1eb483bed7656ec6c2fe0ebebbfb44f51849e816822e7ea1e85a7b567e6a4ffd67ca9dfd9e255a5fadf99f71631be0b3aab89c31b103e1509648b04"
   },
   "full": {
     "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases"
