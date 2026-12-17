@@ -1,12 +1,12 @@
 {
-  "version": "4.0.3",
-  "notes": "목차와 영어가 섞인 글을 원본에 더 가깝게 넣어요.\n· 목차: 화 제목을 줄마다 같은 크기로 가지런히 넣고, 쪽 번호와 점줄은 원본 그대로 둬요.\n· 영어·숫자: 일본어 옆에 따로 쓰인 영어·숫자는 원본 그대로 두고, 대사 속 영어 낱말은 철자 그대로 넣어요.",
+  "version": "4.0.4",
+  "notes": "문의 메일 주소가 잘못 적혀 있던 것을 바로잡았어요. 죄송합니다.\n· 맞는 주소: astlab.studio@gmail.com\n· 전에 메일로 문의하셨다면 저희에게 오지 않았어요. 번거로우시겠지만 한 번 더 보내 주세요.\n· 문의 창에서 지메일·네이버 메일로 바로 쓸 수 있고, 아직 안 보내졌으면 크게 알려 드려요.",
   "patch": {
     "min": "4.0.0",
-    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.3/MangaTranslator_Update_4.0.3.exe",
-    "size": 5481718,
-    "sha256": "5c65f5ded8827c9b13ff9eee8d40835471b6858f4dd58dac1c69aa3666aea59b",
-    "sign": "019adf72e1eb483bed7656ec6c2fe0ebebbfb44f51849e816822e7ea1e85a7b567e6a4ffd67ca9dfd9e255a5fadf99f71631be0b3aab89c31b103e1509648b04"
+    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.4/MangaTranslator_Update_4.0.4.exe",
+    "size": 5482541,
+    "sha256": "b08d49b91bc061e805106490240d9f57f54047fa3accaa902e9978edd3e15b39",
+    "sign": "6a8fbd9c46be9eded90166536bf2fa88e981cbc425bfd5bfde9c9d90e01b7f5504d59b66a332caa617e6be8cbf8a7ae8474296f77e810857785a1396b831610b"
   },
   "full": {
     "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases"
