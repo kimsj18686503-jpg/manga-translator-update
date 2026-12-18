@@ -1,12 +1,12 @@
 {
-  "version": "4.0.4",
-  "notes": "문의 메일 주소가 잘못 적혀 있던 것을 바로잡았어요. 죄송합니다.\n· 맞는 주소: astlab.studio@gmail.com\n· 전에 메일로 문의하셨다면 저희에게 오지 않았어요. 번거로우시겠지만 한 번 더 보내 주세요.\n· 문의 창에서 지메일·네이버 메일로 바로 쓸 수 있고, 아직 안 보내졌으면 크게 알려 드려요.",
+  "version": "4.0.5",
+  "notes": "만화 보는 화면이 좋아졌어요.\n· 단축키를 바꿀 수 있어요. (톱니 단추 → 키보드 → 단축키 보기 · 바꾸기)\n· 마지막 쪽에서 한 번 더 넘기면 같은 폴더의 다음 책이 열려요.\n· 아래 막대의 ‹ 이전 책 · 다음 책 › 단추나 키보드의 [ 와 ] 키로도 넘어가요.",
   "patch": {
     "min": "4.0.0",
-    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.4/MangaTranslator_Update_4.0.4.exe",
-    "size": 5482541,
-    "sha256": "b08d49b91bc061e805106490240d9f57f54047fa3accaa902e9978edd3e15b39",
-    "sign": "6a8fbd9c46be9eded90166536bf2fa88e981cbc425bfd5bfde9c9d90e01b7f5504d59b66a332caa617e6be8cbf8a7ae8474296f77e810857785a1396b831610b"
+    "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases/download/v4.0.5/MangaTranslator_Update_4.0.5.exe",
+    "size": 5487366,
+    "sha256": "20b4c2c90bed9c87313001625a028583002bd62b49cd7c03b30e5ca0f81b8bce",
+    "sign": "1f837946cf2fe40b60999264bed58ca83443afd867eca4528ff35956239140361c112e8d56cf3ad416e442106dfe017d7c09176c890d9ff8f2493d06370d8505"
   },
   "full": {
     "url": "https://github.com/kimsj18686503-jpg/manga-translator-update/releases"
